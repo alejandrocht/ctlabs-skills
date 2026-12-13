@@ -1,0 +1,14 @@
+{
+  "name": "ctlabs",
+  "owner": { "name": "CT LABS", "url": "https://www.ctlabs.com.pe" },
+  "description": "Skills de CT LABS en español para crear la web de tu negocio con Claude Code.",
+  "plugins": [
+    {
+      "name": "ctlabs-web",
+      "source": "./",
+      "description": "Entrevista de negocio, diseño con preguntas, animaciones sobrias y publicación en Netlify.",
+      "category": "productivity",
+      "keywords": ["web", "negocio", "diseño", "tailwind", "netlify", "español"]
+    }
+  ]
+}

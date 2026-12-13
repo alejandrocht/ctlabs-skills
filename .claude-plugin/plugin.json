@@ -1,0 +1,16 @@
+{
+  "name": "ctlabs-web",
+  "version": "1.0.0",
+  "description": "Skills de CT LABS en español para crear la web de tu negocio con Claude Code, sin saber programar.",
+  "author": { "name": "CT LABS", "url": "https://www.ctlabs.com.pe" },
+  "homepage": "https://www.ctlabs.com.pe",
+  "repository": "https://github.com/alejandrocht/ctlabs-skills",
+  "license": "MIT",
+  "keywords": ["web", "negocio", "diseño", "tailwind", "netlify", "español"],
+  "skills": [
+    "./skills/entrevista-negocio",
+    "./skills/diseno-con-preguntas",
+    "./skills/animaciones-sobrias",
+    "./skills/publicar-en-netlify"
+  ]
+}
