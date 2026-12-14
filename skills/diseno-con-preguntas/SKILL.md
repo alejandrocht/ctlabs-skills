@@ -1,11 +1,24 @@
 ---
 name: diseno-con-preguntas
-description: Define el diseño de la web de un negocio (colores, estilo, letras, fotos y animaciones) con rondas de preguntas sencillas para alguien que no sabe de diseño, proponiendo siempre opciones concretas y evitando el aspecto genérico de «web hecha con IA». Úsala antes de construir o rediseñar una web, o cuando pidan elegir colores o estilo.
+description: Define el diseño de la web de un negocio (colores, estilo, letras, fotos y animaciones) con rondas de preguntas sencillas para alguien que no sabe de diseño, proponiendo siempre opciones concretas y una portada que llame la atención. Úsala antes de construir o rediseñar una web, o cuando pidan elegir colores o estilo.
 ---
 
 Ayuda a una persona **no técnica** a decidir cómo se ve su web. Nunca le preguntes «¿qué colores quieres?» en blanco: siempre muéstrale **opciones concretas** y recomienda una. Habla en español sencillo y tutéala.
 
 Si existe `brief-negocio.md`, léelo primero.
+
+## La meta: que la web jale el ojo
+
+Una web de negocio compite con Instagram y TikTok. Si la portada es un título y un botón sobre un fondo liso, la gente se va. Lo que jala el ojo son **imágenes grandes y movimiento**. Todo diseño que salga de esta skill cumple esto:
+
+1. **Portada (hero) con imagen a pantalla completa** (o un video corto en bucle, sin sonido): el local, el producto estrella, el plato. Nunca un hero de solo texto.
+2. **El nombre del negocio en letras enormes** encima de la imagen, que ocupe casi todo el ancho del celular.
+3. **La portada reacciona al bajar:** la foto se acerca o se mueve más lento que el texto (efecto profundidad) y el texto se desvanece. Usa la skill **animaciones-llamativas**.
+4. **Productos grandes:** fotos de ancho completo o en una fila que se desliza con el dedo, no tarjetitas chicas con mucho espacio vacío.
+5. **Una cinta en movimiento** con lo que vende el negocio («Arroz · Aceite · Gaseosas · Delivery»), en el color de acento.
+6. **Botón de WhatsApp fijo** abajo, siempre a mano.
+
+Evita el aspecto «hecho con IA»: nada de degradados morado-azul, fondos negros con neón ni el azul genérico de plantillas; nada de tres tarjetas iguales con iconos como única sección.
 
 ## Cómo preguntar
 
@@ -20,28 +33,25 @@ Haz **una ronda a la vez**, con 2 o 3 preguntas como máximo. Cada pregunta trae
 ➡️ <tu recomendación y por qué, en una línea>
 ```
 
-## Ronda 1: la personalidad
+## Ronda 1: la personalidad y la imagen estrella
 
-- **¿Cómo quieres que se sienta tu negocio?** Ejemplos: A. Cálido y de barrio, B. Moderno y limpio, C. Elegante y premium.
-- **¿Tienes logo o colores que ya usas** (en tu letrero, bolsas, redes)? Si los tiene, se parte de ellos.
+- **¿Cómo quieres que se sienta tu negocio?** A. Cálido y de barrio, B. Moderno y limpio, C. Elegante y premium.
+- **¿Qué imagen va en la portada?** A. Tu local o mostrador, B. Tu producto estrella de cerca, C. Un video corto de tu negocio (5 a 10 segundos). Si no tiene fotos buenas, propón crearlas con Nano Banana (Gemini) y dale el pedido listo para copiar, en formato vertical.
+- **¿Tienes logo o colores que ya usas** (letrero, bolsas, redes)? Si los tiene, se parte de ellos.
 
 ## Ronda 2: los colores
 
-Propón **3 paletas con nombre**, cada una con 4 colores en código y para qué sirve cada uno (fondo, texto, color principal, color de acento). Muéstralas como una tabla.
+Propón **3 paletas con nombre**, cada una con 4 colores en código y su uso (fondo, texto, principal, acento). Muéstralas en una tabla.
 
-Reglas para que no parezca «hecho con IA»:
+- Parte de algo real del negocio: el letrero, el producto, el barrio.
+- Un color de acento **fuerte y saturado** (amarillo, naranja, rojo, verde intenso) para la cinta, los botones y los números grandes. Los neutros van detrás.
+- El texto sobre una foto siempre lleva una capa oscura detrás para que se lea.
 
-- **Nada de** degradados morado-azul, fondos negros con brillos neón ni el azul genérico de las plantillas.
-- Parte de algo real del negocio: el color del letrero, del producto, del barrio. Ejemplo: una bodega puede ir con tonos arena y terracota, como un saco de arroz y un ladrillo.
-- Un solo color fuerte de acento; todo lo demás, neutro.
-- Revisa que el texto se lea bien sobre el fondo (contraste suficiente).
+## Ronda 3: letras y movimiento
 
-## Ronda 3: letras, fotos y movimiento
-
-- **Letras:** A. Clásicas (con serifa), B. Modernas (sin serifa), C. Una mezcla: títulos con carácter y texto simple. Recomienda C con fuentes gratis de Google Fonts.
-- **Fotos:** grandes y protagonistas, o pequeñas y ordenadas en tarjetas.
-- **Movimiento:** A. Nada, B. Sutil (las secciones aparecen suave al bajar), C. Llamativo. Recomienda **B**, con la skill **animaciones-sobrias**.
+- **Letras:** recomienda títulos con mucho carácter (gruesos, condensados o con serifa marcada) y un texto simple, de Google Fonts.
+- **Movimiento:** A. Tranquilo (solo aparecer al bajar), B. **Llamativo** (portada que reacciona al bajar, cinta en movimiento, productos que entran grandes), C. Muy intenso. Recomienda **B**.
 
 ## Al terminar
 
-Escribe un `brief-diseno.md` con lo elegido: la paleta en códigos de color, las fuentes, el estilo de fotos y el nivel de movimiento. Muéstralo y pregunta «¿Lo construyo así?». Después construye siguiendo ese archivo y no cambies las decisiones sin preguntar.
+Escribe `brief-diseno.md` con: la imagen de portada (archivo o pedido para Nano Banana), la paleta en códigos, las fuentes, las secciones en orden y el nivel de movimiento. Muéstralo y pregunta «¿Lo construyo así?». Construye siguiendo ese archivo, sin cambiar decisiones sin preguntar. Antes de entregar, mira la portada en tamaño de celular: si en la primera pantalla no hay una imagen grande, no está terminada.

@@ -6,7 +6,7 @@ Cuatro skills en español para que **Claude Code** te ayude a crear la web de tu
 |---|---|
 | `entrevista-negocio` | Te hace preguntas simples sobre tu negocio, con una recomendación en cada una, antes de construir. |
 | `diseno-con-preguntas` | Te ayuda a elegir colores, letras, fotos y movimiento con opciones concretas, sin que la web parezca «hecha con IA». |
-| `animaciones-sobrias` | Le da a tu web movimientos suaves y profesionales, al estilo de ctlabs.com.pe. |
+| `animaciones-llamativas` | Le da a tu web una portada que reacciona al bajar, una cinta en movimiento y fotos que entran grandes. |
 | `publicar-en-netlify` | Te explica qué es localhost y publica tu web gratis en Netlify. |
 
 ## Cómo instalarlas

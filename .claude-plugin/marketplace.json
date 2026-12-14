@@ -6,7 +6,7 @@
     {
       "name": "ctlabs-web",
       "source": "./",
-      "description": "Entrevista de negocio, diseño con preguntas, animaciones sobrias y publicación en Netlify.",
+      "description": "Entrevista de negocio, diseño con preguntas, animaciones llamativas y publicación en Netlify.",
       "category": "productivity",
       "keywords": ["web", "negocio", "diseño", "tailwind", "netlify", "español"]
     }
