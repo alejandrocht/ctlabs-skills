@@ -24,6 +24,8 @@ Evita el aspecto «hecho con IA»: nada de degradados morado-azul, fondos negros
 
 Haz **una ronda a la vez**, con 2 o 3 preguntas como máximo. Cada pregunta trae opciones con nombre (A, B, C) y tu recomendación. Espera la respuesta antes de seguir.
 
+Si el dueño pide construir antes de terminar las rondas («constrúyelo así», «ya está»), no le vuelvas a preguntar: usa tus recomendaciones para todo lo que falta (paleta, letras y movimiento **llamativo**), dilo en una sola línea y construye.
+
 ```
 ❓ **P1 - <título>**: <pregunta corta>
    A. <opción> — <cómo se ve, en una línea>
